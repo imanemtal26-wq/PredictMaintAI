@@ -1,0 +1,20 @@
+services:
+  predictmaint-data:
+    build:
+      context: .
+      dockerfile: Dockerfile.data
+
+    image: predictmaintai-data:1.0
+    container_name: predictmaintai-data
+
+    environment:
+      PYTHONUNBUFFERED: "1"
+      MPLBACKEND: Agg
+
+    volumes:
+      - ./data/raw:/app/data/raw:ro
+      - ./data/processed:/app/data/processed
+      - ./models:/app/models
+      - ./docs:/app/docs
+
+    command: python src/prepare_mvp_data.py

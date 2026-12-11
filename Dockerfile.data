@@ -1,0 +1,22 @@
+
+FROM python:3.11-slim
+
+LABEL maintainer="Imane Mtal"
+LABEL project="PredictMaintAI - PFA B11"
+
+ENV PYTHONUNBUFFERED=1
+ENV PYTHONDONTWRITEBYTECODE=1
+ENV MPLBACKEND=Agg
+
+WORKDIR /app
+
+COPY requirements-data.txt .
+
+RUN pip install --no-cache-dir -r requirements-data.txt
+
+COPY src/ ./src/
+COPY tests/ ./tests/
+
+RUN mkdir -p data/raw data/processed models docs/figures
+
+CMD ["python", "src/prepare_mvp_data.py"]

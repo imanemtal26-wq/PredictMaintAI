@@ -1,0 +1,15 @@
+.venv/
+venv/
+.git/
+.vscode/
+__pycache__/
+**/__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+*.pyc
+.env
+data/
+models/
+docs/
+*.docx
+*.zip
