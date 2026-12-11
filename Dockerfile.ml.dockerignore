@@ -1,0 +1,15 @@
+
+.venv/
+venv/
+.git/
+.vscode/
+.pytest_cache/
+**/__pycache__/
+**/*.pyc
+data/
+models/
+docs/
+notebooks/
+*.zip
+*.log
+*.joblib

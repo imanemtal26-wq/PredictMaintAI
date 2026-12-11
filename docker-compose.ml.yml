@@ -1,0 +1,43 @@
+
+name: predictmaintai-ml
+
+services:
+
+  ml:
+
+    build:
+      context: .
+      dockerfile: Dockerfile.ml
+
+    image: predictmaintai-ml:1.0
+
+    ports:
+      - "127.0.0.1:8503:8501"
+
+    environment:
+      PYTHONUNBUFFERED: "1"
+      MPLBACKEND: Agg
+
+    volumes:
+      - ./data/raw:/app/data/raw:ro
+      - ml_processed:/app/data/processed
+      - ml_models:/app/models
+      - ml_docs:/app/docs
+
+    command:
+      - python
+      - -m
+      - streamlit
+      - run
+      - dashboard/app.py
+      - --server.address=0.0.0.0
+      - --server.port=8501
+      - --server.headless=true
+
+volumes:
+
+  ml_processed:
+
+  ml_models:
+
+  ml_docs:

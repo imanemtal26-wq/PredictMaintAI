@@ -6,9 +6,9 @@
     "MAE": 22.038681640673936,
     "RMSE": 31.69727517497588,
     "R2": 0.7038534743313084,
-    "NASA_Score": 3898135.3166355314,
-    "training_time": 114.62834629998542,
-    "prediction_time": 0.8504325000103563,
+    "NASA_Score": 3898135.3166355295,
+    "training_time": 80.34658430001582,
+    "prediction_time": 0.17396569999982603,
     "parameters": {
         "bootstrap": true,
         "categorical_features": null,
