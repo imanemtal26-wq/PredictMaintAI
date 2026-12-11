@@ -1,0 +1,12 @@
+{
+    "model": "Linear Regression",
+    "responsable": "Safae Assal",
+    "split": "validation",
+    "observations": 3490,
+    "MAE": 25.403829856603963,
+    "RMSE": 32.14056773021365,
+    "R2": 0.6955122188528486,
+    "NASA_Score": 301276.02604988683,
+    "training_time": 0.31290160000207834,
+    "prediction_time": 0.0041726999916136265
+}
