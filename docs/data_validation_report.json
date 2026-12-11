@@ -1,0 +1,79 @@
+{
+    "project": "PredictMaintAI",
+    "responsable": "Imane Mtal",
+    "dataset": "NASA C-MAPSS FD001",
+    "seance": 6,
+    "date": "2026-12-11T03:07:14.173856",
+    "datasets": {
+        "train": {
+            "rows": 16561,
+            "columns": 80,
+            "engines": 80,
+            "missing_values": 0,
+            "duplicate_cycles": 0
+        },
+        "validation": {
+            "rows": 4070,
+            "columns": 80,
+            "engines": 20,
+            "missing_values": 0,
+            "duplicate_cycles": 0
+        },
+        "test": {
+            "rows": 13096,
+            "columns": 79,
+            "engines": 100,
+            "missing_values": 0,
+            "duplicate_cycles": 0
+        }
+    },
+    "sequences": {
+        "train": {
+            "X_shape": [
+                14241,
+                30,
+                77
+            ],
+            "y_shape": [
+                14241
+            ],
+            "window_size": 30,
+            "features": 77,
+            "invalid_values": 0,
+            "labels_aligned": true,
+            "negative_rul": 0
+        },
+        "val": {
+            "X_shape": [
+                3490,
+                30,
+                77
+            ],
+            "y_shape": [
+                3490
+            ],
+            "window_size": 30,
+            "features": 77,
+            "invalid_values": 0,
+            "labels_aligned": true,
+            "negative_rul": 0
+        },
+        "test": {
+            "X_shape": [
+                100,
+                30,
+                77
+            ],
+            "y_shape": [
+                100
+            ],
+            "window_size": 30,
+            "features": 77,
+            "invalid_values": 0,
+            "labels_aligned": true,
+            "negative_rul": 0
+        }
+    },
+    "engine_separation": true,
+    "status": "VALIDATED"
+}
